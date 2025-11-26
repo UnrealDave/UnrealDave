@@ -1,4 +1,12 @@
 ## Hi there 👋
+I'm David Amuzu, an IT student from Accra, Ghana.
+I'm a programmer and learning DevOps too.
+
+I'm open for freelance work. 
+
+I can help with a wide range of simple tasks while I continue learning — writing and typing, copy-pasting, setting things up, data entry and formatting, basic website updates, testing and reporting issues, IT help desk-style support, and other straightforward jobs.
+
+I'm entering my second year at KNUST in Janurary,2026 and I'm currently having my internship at Cloudware Africa (DevOps).
 
 <!--
 **UnrealDave/UnrealDave** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
